@@ -46,7 +46,8 @@
     "target_price": 963.95,
     "analyst_count": 40,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:54.034292+00:00"
   },
   {
     "ticker": "BHARTIARTL.NS",
@@ -95,7 +96,8 @@
     "target_price": 2376.7942,
     "analyst_count": 34,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:54.370972+00:00"
   },
   {
     "ticker": "ICICIBANK.NS",
@@ -144,7 +146,8 @@
     "target_price": 1785.439,
     "analyst_count": 41,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:54.701232+00:00"
   },
   {
     "ticker": "SBIN.NS",
@@ -193,7 +196,8 @@
     "target_price": 1232.0256,
     "analyst_count": 39,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:54.890354+00:00"
   },
   {
     "ticker": "BAJFINANCE.NS",
@@ -242,7 +246,8 @@
     "target_price": 1171.0625,
     "analyst_count": 32,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:55.091519+00:00"
   },
   {
     "ticker": "LT.NS",
@@ -291,7 +296,8 @@
     "target_price": 4536.9287,
     "analyst_count": 28,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:55.491628+00:00"
   },
   {
     "ticker": "KOTAKBANK.NS",
@@ -340,7 +346,8 @@
     "target_price": 502.6842,
     "analyst_count": 38,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:55.743634+00:00"
   },
   {
     "ticker": "HINDUNILVR.NS",
@@ -389,7 +396,8 @@
     "target_price": 2250.2703,
     "analyst_count": 37,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:55.993172+00:00"
   },
   {
     "ticker": "SUNPHARMA.NS",
@@ -438,7 +446,8 @@
     "target_price": 2108.606,
     "analyst_count": 33,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:56.395951+00:00"
   },
   {
     "ticker": "AXISBANK.NS",
@@ -487,7 +496,8 @@
     "target_price": 1596.25,
     "analyst_count": 40,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:56.586305+00:00"
   },
   {
     "ticker": "ADANIPORTS.NS",
@@ -536,7 +546,8 @@
     "target_price": 2157.2917,
     "analyst_count": 24,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:56.770965+00:00"
   },
   {
     "ticker": "MARUTI.NS",
@@ -585,7 +596,8 @@
     "target_price": 14541.737,
     "analyst_count": 38,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:57.073563+00:00"
   },
   {
     "ticker": "TITAN.NS",
@@ -634,7 +646,8 @@
     "target_price": 5516.6284,
     "analyst_count": 35,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:57.348956+00:00"
   },
   {
     "ticker": "HCLTECH.NS",
@@ -683,7 +696,8 @@
     "target_price": 1302.7949,
     "analyst_count": 39,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:57.547069+00:00"
   },
   {
     "ticker": "ITC.NS",
@@ -732,7 +746,8 @@
     "target_price": 319.9091,
     "analyst_count": 33,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:57.656010+00:00"
   },
   {
     "ticker": "ULTRACEMCO.NS",
@@ -781,7 +796,8 @@
     "target_price": 13644.277,
     "analyst_count": 36,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:57.871094+00:00"
   },
   {
     "ticker": "HAL.NS",
@@ -830,7 +846,8 @@
     "target_price": 5684.8887,
     "analyst_count": 27,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:58.008604+00:00"
   },
   {
     "ticker": "ADANIENT.NS",
@@ -879,7 +896,8 @@
     "target_price": 3429.0,
     "analyst_count": 4,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:58.220585+00:00"
   },
   {
     "ticker": "JSWSTEEL.NS",
@@ -928,7 +946,8 @@
     "target_price": 1399.9714,
     "analyst_count": 35,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:58.331346+00:00"
   },
   {
     "ticker": "DIVISLAB.NS",
@@ -977,7 +996,8 @@
     "target_price": 11163.393,
     "analyst_count": 28,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:58.521966+00:00"
   },
   {
     "ticker": "NTPC.NS",
@@ -1026,7 +1046,8 @@
     "target_price": 418.0,
     "analyst_count": 28,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:58.725848+00:00"
   },
   {
     "ticker": "BEL.NS",
@@ -1075,7 +1096,8 @@
     "target_price": 496.7812,
     "analyst_count": 32,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:58.897039+00:00"
   },
   {
     "ticker": "BAJAJFINSV.NS",
@@ -1124,7 +1146,8 @@
     "target_price": 2202.5386,
     "analyst_count": 13,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:59.144079+00:00"
   },
   {
     "ticker": "BAJAJ-AUTO.NS",
@@ -1173,7 +1196,8 @@
     "target_price": 12039.929,
     "analyst_count": 42,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:59.309440+00:00"
   },
   {
     "ticker": "ONGC.NS",
@@ -1222,7 +1246,8 @@
     "target_price": 287.069,
     "analyst_count": 29,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:59.663057+00:00"
   },
   {
     "ticker": "POWERGRID.NS",
@@ -1271,7 +1296,8 @@
     "target_price": 311.24,
     "analyst_count": 25,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:41:59.841022+00:00"
   },
   {
     "ticker": "NESTLEIND.NS",
@@ -1320,7 +1346,8 @@
     "target_price": 1504.5883,
     "analyst_count": 34,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:00.019877+00:00"
   },
   {
     "ticker": "ASIANPAINT.NS",
@@ -1369,7 +1396,8 @@
     "target_price": 2764.9412,
     "analyst_count": 34,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:00.198868+00:00"
   },
   {
     "ticker": "COALINDIA.NS",
@@ -1418,7 +1446,8 @@
     "target_price": 457.6363,
     "analyst_count": 22,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:00.366152+00:00"
   },
   {
     "ticker": "DMART.NS",
@@ -1467,7 +1496,8 @@
     "target_price": 3881.879,
     "analyst_count": 33,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:00.659168+00:00"
   },
   {
     "ticker": "EICHERMOT.NS",
@@ -1516,7 +1546,8 @@
     "target_price": 8540.625,
     "analyst_count": 40,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:00.822334+00:00"
   },
   {
     "ticker": "INDIGO.NS",
@@ -1565,7 +1596,8 @@
     "target_price": 5662.92,
     "analyst_count": 25,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:01.111190+00:00"
   },
   {
     "ticker": "GRASIM.NS",
@@ -1614,7 +1646,8 @@
     "target_price": 3732.2,
     "analyst_count": 10,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:01.501763+00:00"
   },
   {
     "ticker": "TATASTEEL.NS",
@@ -1663,7 +1696,8 @@
     "target_price": 206.7429,
     "analyst_count": 35,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:01.865715+00:00"
   },
   {
     "ticker": "HINDALCO.NS",
@@ -1712,7 +1746,8 @@
     "target_price": 1117.2333,
     "analyst_count": 30,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:02.070255+00:00"
   },
   {
     "ticker": "ADANIGREEN.NS",
@@ -1761,7 +1796,8 @@
     "target_price": 1521.0,
     "analyst_count": 10,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:02.453892+00:00"
   },
   {
     "ticker": "DLF.NS",
@@ -1810,7 +1846,8 @@
     "target_price": 819.4783,
     "analyst_count": 23,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:02.601730+00:00"
   },
   {
     "ticker": "WIPRO.NS",
@@ -1859,7 +1896,8 @@
     "target_price": 174.3421,
     "analyst_count": 38,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:02.776928+00:00"
   },
   {
     "ticker": "TORNTPHARM.NS",
@@ -1908,7 +1946,8 @@
     "target_price": 5472.7856,
     "analyst_count": 28,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:02.993960+00:00"
   },
   {
     "ticker": "SBILIFE.NS",
@@ -1957,7 +1996,8 @@
     "target_price": 2235.0,
     "analyst_count": 35,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:03.194774+00:00"
   },
   {
     "ticker": "TRENT.NS",
@@ -2006,7 +2046,8 @@
     "target_price": 3414.0493,
     "analyst_count": 27,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:03.371323+00:00"
   },
   {
     "ticker": "MOTHERSON.NS",
@@ -2055,7 +2096,8 @@
     "target_price": 184.9545,
     "analyst_count": 22,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:03.547885+00:00"
   },
   {
     "ticker": "PNB.NS",
@@ -2104,7 +2146,8 @@
     "target_price": 132.8333,
     "analyst_count": 18,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:03.763630+00:00"
   },
   {
     "ticker": "BSE.NS",
@@ -2153,7 +2196,8 @@
     "target_price": 4005.0476,
     "analyst_count": 21,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:03.965407+00:00"
   },
   {
     "ticker": "UNIONBANK.NS",
@@ -2202,7 +2246,8 @@
     "target_price": 207.7059,
     "analyst_count": 17,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:04.168696+00:00"
   },
   {
     "ticker": "TECHM.NS",
@@ -2251,7 +2296,8 @@
     "target_price": 915.8975,
     "analyst_count": 39,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:04.645740+00:00"
   },
   {
     "ticker": "PIDILITIND.NS",
@@ -2300,7 +2346,8 @@
     "target_price": 1659.3182,
     "analyst_count": 22,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:04.834893+00:00"
   },
   {
     "ticker": "ABB.NS",
@@ -2349,7 +2396,8 @@
     "target_price": 7281.593,
     "analyst_count": 27,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:04.956254+00:00"
   },
   {
     "ticker": "BHEL.NS",
@@ -2398,7 +2446,8 @@
     "target_price": 436.7895,
     "analyst_count": 19,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:05.167316+00:00"
   },
   {
     "ticker": "CHOLAFIN.NS",
@@ -2447,7 +2496,8 @@
     "target_price": 1937.9032,
     "analyst_count": 31,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:05.296051+00:00"
   },
   {
     "ticker": "JIOFIN.NS",
@@ -2496,7 +2546,8 @@
     "target_price": 286.5,
     "analyst_count": 2,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:05.593307+00:00"
   },
   {
     "ticker": "VBL.NS",
@@ -2545,7 +2596,8 @@
     "target_price": 518.5533,
     "analyst_count": 27,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:05.822283+00:00"
   },
   {
     "ticker": "BAJAJHLDNG.NS",
@@ -2594,7 +2646,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:06.002485+00:00"
   },
   {
     "ticker": "LAURUSLABS.NS",
@@ -2643,7 +2696,8 @@
     "target_price": 2203.4285,
     "analyst_count": 14,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:06.295103+00:00"
   },
   {
     "ticker": "SIEMENS.NS",
@@ -2692,7 +2746,8 @@
     "target_price": 3911.577,
     "analyst_count": 26,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:06.468617+00:00"
   },
   {
     "ticker": "BPCL.NS",
@@ -2741,7 +2796,8 @@
     "target_price": 334.0968,
     "analyst_count": 31,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:06.665830+00:00"
   },
   {
     "ticker": "APOLLOHOSP.NS",
@@ -2790,7 +2846,8 @@
     "target_price": 9994.833,
     "analyst_count": 30,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:06.856865+00:00"
   },
   {
     "ticker": "INDHOTEL.NS",
@@ -2839,7 +2896,8 @@
     "target_price": 885.7586,
     "analyst_count": 29,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:07.086536+00:00"
   },
   {
     "ticker": "HDFCLIFE.NS",
@@ -2888,7 +2946,8 @@
     "target_price": 712.9091,
     "analyst_count": 33,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:07.226403+00:00"
   },
   {
     "ticker": "GAIL.NS",
@@ -2937,7 +2996,8 @@
     "target_price": 201.0667,
     "analyst_count": 30,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:07.476523+00:00"
   },
   {
     "ticker": "MARICO.NS",
@@ -2986,7 +3046,8 @@
     "target_price": 968.4737,
     "analyst_count": 38,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:07.824000+00:00"
   },
   {
     "ticker": "BRITANNIA.NS",
@@ -3035,7 +3096,8 @@
     "target_price": 5701.9697,
     "analyst_count": 33,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:08.199632+00:00"
   },
   {
     "ticker": "CANBK.NS",
@@ -3084,7 +3146,8 @@
     "target_price": 149.5238,
     "analyst_count": 21,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:08.459793+00:00"
   },
   {
     "ticker": "ZYDUSLIFE.NS",
@@ -3133,7 +3196,8 @@
     "target_price": 1244.8386,
     "analyst_count": 28,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:08.714937+00:00"
   },
   {
     "ticker": "CUMMINSIND.NS",
@@ -3182,7 +3246,8 @@
     "target_price": 5065.727,
     "analyst_count": 22,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:08.897427+00:00"
   },
   {
     "ticker": "CIPLA.NS",
@@ -3231,7 +3296,8 @@
     "target_price": 1504.5278,
     "analyst_count": 36,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:09.116259+00:00"
   },
   {
     "ticker": "PAYTM.NS",
@@ -3280,7 +3346,8 @@
     "target_price": 1987.8182,
     "analyst_count": 22,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:09.331149+00:00"
   },
   {
     "ticker": "JINDALSTEL.NS",
@@ -3329,7 +3396,8 @@
     "target_price": 1207.4517,
     "analyst_count": 31,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:09.505997+00:00"
   },
   {
     "ticker": "ABCAPITAL.NS",
@@ -3378,7 +3446,8 @@
     "target_price": 463.1429,
     "analyst_count": 14,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:09.691182+00:00"
   },
   {
     "ticker": "DRREDDY.NS",
@@ -3427,7 +3496,8 @@
     "target_price": 1369.2703,
     "analyst_count": 37,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:09.929986+00:00"
   },
   {
     "ticker": "POLYCAB.NS",
@@ -3476,7 +3546,8 @@
     "target_price": 9819.8,
     "analyst_count": 30,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:10.429059+00:00"
   },
   {
     "ticker": "MANKIND.NS",
@@ -3525,7 +3596,8 @@
     "target_price": 2703.2632,
     "analyst_count": 19,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:10.591531+00:00"
   },
   {
     "ticker": "TATACONSUM.NS",
@@ -3574,7 +3646,8 @@
     "target_price": 1228.6296,
     "analyst_count": 27,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:10.802184+00:00"
   },
   {
     "ticker": "HEROMOTOCO.NS",
@@ -3623,7 +3696,8 @@
     "target_price": 6103.7104,
     "analyst_count": 38,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:10.980859+00:00"
   },
   {
     "ticker": "IRFC.NS",
@@ -3672,7 +3746,8 @@
     "target_price": 60.0,
     "analyst_count": 1,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:11.176888+00:00"
   },
   {
     "ticker": "AUROPHARMA.NS",
@@ -3721,7 +3796,8 @@
     "target_price": 1891.5555,
     "analyst_count": 27,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:11.447676+00:00"
   },
   {
     "ticker": "TATAPOWER.NS",
@@ -3770,7 +3846,8 @@
     "target_price": 402.3182,
     "analyst_count": 22,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:11.672219+00:00"
   },
   {
     "ticker": "PERSISTENT.NS",
@@ -3819,7 +3896,8 @@
     "target_price": 5850.75,
     "analyst_count": 36,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:11.881525+00:00"
   },
   {
     "ticker": "NYKAA.NS",
@@ -3868,7 +3946,8 @@
     "target_price": 362.8889,
     "analyst_count": 27,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:12.056568+00:00"
   },
   {
     "ticker": "INDUSTOWER.NS",
@@ -3917,7 +3996,8 @@
     "target_price": 432.7826,
     "analyst_count": 23,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:12.278031+00:00"
   },
   {
     "ticker": "MUTHOOTFIN.NS",
@@ -3966,7 +4046,8 @@
     "target_price": 2994.9092,
     "analyst_count": 22,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:12.420203+00:00"
   },
   {
     "ticker": "MAXHEALTH.NS",
@@ -4015,7 +4096,8 @@
     "target_price": 1125.4445,
     "analyst_count": 27,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:12.596603+00:00"
   },
   {
     "ticker": "LUPIN.NS",
@@ -4064,7 +4146,8 @@
     "target_price": 2286.8647,
     "analyst_count": 37,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:12.721782+00:00"
   },
   {
     "ticker": "AMBUJACEM.NS",
@@ -4113,7 +4196,8 @@
     "target_price": 441.8947,
     "analyst_count": 38,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:12.843379+00:00"
   },
   {
     "ticker": "GODREJCP.NS",
@@ -4162,7 +4246,8 @@
     "target_price": 1055.1765,
     "analyst_count": 34,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:12.976594+00:00"
   },
   {
     "ticker": "VEDL.NS",
@@ -4211,7 +4296,8 @@
     "target_price": 302.2222,
     "analyst_count": 9,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:13.139506+00:00"
   },
   {
     "ticker": "JSWENERGY.NS",
@@ -4260,7 +4346,8 @@
     "target_price": 603.3182,
     "analyst_count": 22,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:13.578637+00:00"
   },
   {
     "ticker": "COFORGE.NS",
@@ -4309,7 +4396,8 @@
     "target_price": 2206.7222,
     "analyst_count": 36,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:13.843393+00:00"
   },
   {
     "ticker": "SHREECEM.NS",
@@ -4358,7 +4446,8 @@
     "target_price": 26635.838,
     "analyst_count": 37,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:13.990697+00:00"
   },
   {
     "ticker": "FEDERALBNK.NS",
@@ -4407,7 +4496,8 @@
     "target_price": 370.3529,
     "analyst_count": 34,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:14.175813+00:00"
   },
   {
     "ticker": "BHARATFORG.NS",
@@ -4456,7 +4546,8 @@
     "target_price": 1892.75,
     "analyst_count": 24,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:14.300987+00:00"
   },
   {
     "ticker": "ICICIGI.NS",
@@ -4505,7 +4596,8 @@
     "target_price": 1902.0834,
     "analyst_count": 24,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:14.444198+00:00"
   },
   {
     "ticker": "OFSS.NS",
@@ -4554,7 +4646,8 @@
     "target_price": 13055.0,
     "analyst_count": 2,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:14.965040+00:00"
   },
   {
     "ticker": "GLENMARK.NS",
@@ -4603,7 +4696,8 @@
     "target_price": 2745.818,
     "analyst_count": 11,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:15.289703+00:00"
   },
   {
     "ticker": "JSWINFRA.NS",
@@ -4652,7 +4746,8 @@
     "target_price": 373.8823,
     "analyst_count": 17,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:15.441262+00:00"
   },
   {
     "ticker": "HINDPETRO.NS",
@@ -4701,7 +4796,8 @@
     "target_price": 383.9355,
     "analyst_count": 31,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:15.952622+00:00"
   },
   {
     "ticker": "DIXON.NS",
@@ -4750,7 +4846,8 @@
     "target_price": 14213.148,
     "analyst_count": 27,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:16.140795+00:00"
   },
   {
     "ticker": "NHPC.NS",
@@ -4799,7 +4896,8 @@
     "target_price": 86.4286,
     "analyst_count": 7,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:16.299924+00:00"
   },
   {
     "ticker": "PHOENIXLTD.NS",
@@ -4848,7 +4946,8 @@
     "target_price": 2173.7827,
     "analyst_count": 23,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:16.448740+00:00"
   },
   {
     "ticker": "NAUKRI.NS",
@@ -4897,7 +4996,8 @@
     "target_price": 1462.5,
     "analyst_count": 22,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:16.697670+00:00"
   },
   {
     "ticker": "PRESTIGE.NS",
@@ -4946,7 +5046,8 @@
     "target_price": 1944.3,
     "analyst_count": 20,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:17.910045+00:00"
   },
   {
     "ticker": "SRF.NS",
@@ -4995,7 +5096,8 @@
     "target_price": 2770.2068,
     "analyst_count": 29,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:18.059862+00:00"
   },
   {
     "ticker": "IDFCFIRSTB.NS",
@@ -5044,7 +5146,8 @@
     "target_price": 90.9048,
     "analyst_count": 21,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:18.292165+00:00"
   },
   {
     "ticker": "INDUSINDBK.NS",
@@ -5093,7 +5196,8 @@
     "target_price": 966.8333,
     "analyst_count": 36,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:18.488581+00:00"
   },
   {
     "ticker": "DABUR.NS",
@@ -5142,7 +5246,8 @@
     "target_price": 466.8611,
     "analyst_count": 36,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:18.713200+00:00"
   },
   {
     "ticker": "MOTILALOFS.NS",
@@ -5191,7 +5296,8 @@
     "target_price": 1197.2,
     "analyst_count": 5,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:19.033519+00:00"
   },
   {
     "ticker": "AUBANK.NS",
@@ -5240,7 +5346,8 @@
     "target_price": 1090.9656,
     "analyst_count": 29,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:19.191901+00:00"
   },
   {
     "ticker": "OIL.NS",
@@ -5289,7 +5396,8 @@
     "target_price": 528.6191,
     "analyst_count": 21,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:19.391945+00:00"
   },
   {
     "ticker": "OBEROIRLTY.NS",
@@ -5338,7 +5446,8 @@
     "target_price": 2063.1538,
     "analyst_count": 26,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:19.554092+00:00"
   },
   {
     "ticker": "HAVELLS.NS",
@@ -5387,7 +5496,8 @@
     "target_price": 1282.6471,
     "analyst_count": 34,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:19.693622+00:00"
   },
   {
     "ticker": "LTF.NS",
@@ -5436,7 +5546,8 @@
     "target_price": 316.6842,
     "analyst_count": 19,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:19.981309+00:00"
   },
   {
     "ticker": "WAAREEENER.NS",
@@ -5485,7 +5596,8 @@
     "target_price": 3040.7856,
     "analyst_count": 14,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:20.125599+00:00"
   },
   {
     "ticker": "SAIL.NS",
@@ -5534,7 +5646,8 @@
     "target_price": 183.9643,
     "analyst_count": 28,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:20.425050+00:00"
   },
   {
     "ticker": "ICICIPRULI.NS",
@@ -5583,7 +5696,8 @@
     "target_price": 629.697,
     "analyst_count": 33,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:20.546960+00:00"
   },
   {
     "ticker": "FORTIS.NS",
@@ -5632,7 +5746,8 @@
     "target_price": 1013.95,
     "analyst_count": 20,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:20.697906+00:00"
   },
   {
     "ticker": "WELCORP.NS",
@@ -5681,7 +5796,8 @@
     "target_price": 3101.125,
     "analyst_count": 8,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:20.891019+00:00"
   },
   {
     "ticker": "ALKEM.NS",
@@ -5730,7 +5846,8 @@
     "target_price": 5982.6,
     "analyst_count": 20,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:21.114140+00:00"
   },
   {
     "ticker": "RBLBANK.NS",
@@ -5779,7 +5896,8 @@
     "target_price": 416.25,
     "analyst_count": 20,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:21.340049+00:00"
   },
   {
     "ticker": "BIOCON.NS",
@@ -5828,7 +5946,8 @@
     "target_price": 412.3684,
     "analyst_count": 19,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:21.505247+00:00"
   },
   {
     "ticker": "SCHAEFFLER.NS",
@@ -5877,7 +5996,8 @@
     "target_price": 4611.125,
     "analyst_count": 8,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:21.646960+00:00"
   },
   {
     "ticker": "ATGL.NS",
@@ -5926,7 +6046,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:21.768731+00:00"
   },
   {
     "ticker": "GICRE.NS",
@@ -5975,7 +6096,8 @@
     "target_price": 445.5,
     "analyst_count": 6,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:21.911692+00:00"
   },
   {
     "ticker": "NMDC.NS",
@@ -6024,7 +6146,8 @@
     "target_price": 84.4783,
     "analyst_count": 23,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:22.079641+00:00"
   },
   {
     "ticker": "TORNTPOWER.NS",
@@ -6073,7 +6196,8 @@
     "target_price": 1453.4166,
     "analyst_count": 12,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:22.352204+00:00"
   },
   {
     "ticker": "SONACOMS.NS",
@@ -6122,7 +6246,8 @@
     "target_price": 851.6667,
     "analyst_count": 18,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:22.626584+00:00"
   },
   {
     "ticker": "GODREJPROP.NS",
@@ -6171,7 +6296,8 @@
     "target_price": 2207.8635,
     "analyst_count": 22,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:22.788742+00:00"
   },
   {
     "ticker": "COROMANDEL.NS",
@@ -6220,7 +6346,8 @@
     "target_price": 2328.7,
     "analyst_count": 10,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:22.991462+00:00"
   },
   {
     "ticker": "MRF.NS",
@@ -6269,7 +6396,8 @@
     "target_price": 137978.7,
     "analyst_count": 10,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:23.092775+00:00"
   },
   {
     "ticker": "NATIONALUM.NS",
@@ -6318,7 +6446,8 @@
     "target_price": 388.2857,
     "analyst_count": 14,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:23.396605+00:00"
   },
   {
     "ticker": "BERGEPAINT.NS",
@@ -6367,7 +6496,8 @@
     "target_price": 552.6818,
     "analyst_count": 22,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:23.687836+00:00"
   },
   {
     "ticker": "SBICARD.NS",
@@ -6416,7 +6546,8 @@
     "target_price": 647.3043,
     "analyst_count": 23,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:24.173703+00:00"
   },
   {
     "ticker": "NAVINFLUOR.NS",
@@ -6465,7 +6596,8 @@
     "target_price": 9003.518,
     "analyst_count": 29,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:24.439164+00:00"
   },
   {
     "ticker": "FLUOROCHEM.NS",
@@ -6514,7 +6646,8 @@
     "target_price": 4860.353,
     "analyst_count": 17,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:24.620083+00:00"
   },
   {
     "ticker": "PETRONET.NS",
@@ -6563,7 +6696,8 @@
     "target_price": 329.4516,
     "analyst_count": 31,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:24.880069+00:00"
   },
   {
     "ticker": "TATACOMM.NS",
@@ -6612,7 +6746,8 @@
     "target_price": 2129.0,
     "analyst_count": 11,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:25.245926+00:00"
   },
   {
     "ticker": "COLPAL.NS",
@@ -6661,7 +6796,8 @@
     "target_price": 1886.8846,
     "analyst_count": 26,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:25.346057+00:00"
   },
   {
     "ticker": "GLAXO.NS",
@@ -6710,7 +6846,8 @@
     "target_price": 3146.6,
     "analyst_count": 5,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:25.471191+00:00"
   },
   {
     "ticker": "UPL.NS",
@@ -6759,7 +6896,8 @@
     "target_price": 654.353,
     "analyst_count": 17,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:25.633554+00:00"
   },
   {
     "ticker": "MPHASIS.NS",
@@ -6808,7 +6946,8 @@
     "target_price": 2791.111,
     "analyst_count": 36,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:25.786594+00:00"
   },
   {
     "ticker": "LTTS.NS",
@@ -6857,7 +6996,8 @@
     "target_price": 3880.6775,
     "analyst_count": 31,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:25.966530+00:00"
   },
   {
     "ticker": "BALKRISIND.NS",
@@ -6906,7 +7046,8 @@
     "target_price": 2452.158,
     "analyst_count": 19,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:26.159947+00:00"
   },
   {
     "ticker": "IPCALAB.NS",
@@ -6955,7 +7096,8 @@
     "target_price": 2098.111,
     "analyst_count": 18,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:26.314124+00:00"
   },
   {
     "ticker": "PATANJALI.NS",
@@ -7004,7 +7146,8 @@
     "target_price": 503.25,
     "analyst_count": 4,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:26.559779+00:00"
   },
   {
     "ticker": "JKCEMENT.NS",
@@ -7053,7 +7196,8 @@
     "target_price": 5942.25,
     "analyst_count": 28,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:26.710830+00:00"
   },
   {
     "ticker": "SUPREMEIND.NS",
@@ -7102,7 +7246,8 @@
     "target_price": 3898.2415,
     "analyst_count": 29,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:27.044330+00:00"
   },
   {
     "ticker": "KPRMILL.NS",
@@ -7151,7 +7296,8 @@
     "target_price": 1276.8462,
     "analyst_count": 13,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:27.148354+00:00"
   },
   {
     "ticker": "WOCKPHARMA.NS",
@@ -7200,7 +7346,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:27.254557+00:00"
   },
   {
     "ticker": "VOLTAS.NS",
@@ -7249,7 +7396,8 @@
     "target_price": 1247.1765,
     "analyst_count": 34,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:27.604723+00:00"
   },
   {
     "ticker": "JBCHEPHARM.NS",
@@ -7298,7 +7446,8 @@
     "target_price": 2328.1428,
     "analyst_count": 7,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:27.752839+00:00"
   },
   {
     "ticker": "MEDANTA.NS",
@@ -7347,7 +7496,8 @@
     "target_price": 1665.1052,
     "analyst_count": 19,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:27.959226+00:00"
   },
   {
     "ticker": "ENDURANCE.NS",
@@ -7396,7 +7546,8 @@
     "target_price": 3070.8667,
     "analyst_count": 15,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:28.184462+00:00"
   },
   {
     "ticker": "IRCTC.NS",
@@ -7445,7 +7596,8 @@
     "target_price": 653.0,
     "analyst_count": 8,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:28.326815+00:00"
   },
   {
     "ticker": "BLUESTARCO.NS",
@@ -7494,7 +7646,8 @@
     "target_price": 1721.8077,
     "analyst_count": 26,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:28.521726+00:00"
   },
   {
     "ticker": "PAGEIND.NS",
@@ -7543,7 +7696,8 @@
     "target_price": 36785.883,
     "analyst_count": 26,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:28.676100+00:00"
   },
   {
     "ticker": "ANGELONE.NS",
@@ -7592,7 +7746,8 @@
     "target_price": 358.5,
     "analyst_count": 12,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:29.031464+00:00"
   },
   {
     "ticker": "DELHIVERY.NS",
@@ -7641,7 +7796,8 @@
     "target_price": 528.15,
     "analyst_count": 20,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:29.223816+00:00"
   },
   {
     "ticker": "ASTRAL.NS",
@@ -7690,7 +7846,8 @@
     "target_price": 1643.9642,
     "analyst_count": 28,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:29.360107+00:00"
   },
   {
     "ticker": "STARHEALTH.NS",
@@ -7739,7 +7896,8 @@
     "target_price": 640.5909,
     "analyst_count": 22,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:29.501307+00:00"
   },
   {
     "ticker": "LICHSGFIN.NS",
@@ -7788,7 +7946,8 @@
     "target_price": 599.44,
     "analyst_count": 25,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:29.661421+00:00"
   },
   {
     "ticker": "LALPATHLAB.NS",
@@ -7837,7 +7996,8 @@
     "target_price": 2213.2307,
     "analyst_count": 26,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:29.836500+00:00"
   },
   {
     "ticker": "EXIDEIND.NS",
@@ -7886,7 +8046,8 @@
     "target_price": 441.6875,
     "analyst_count": 16,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:29.978404+00:00"
   },
   {
     "ticker": "STLTECH.NS",
@@ -7935,7 +8096,8 @@
     "target_price": 1473.3334,
     "analyst_count": 3,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:30.138733+00:00"
   },
   {
     "ticker": "CRAFTSMAN.NS",
@@ -7984,7 +8146,8 @@
     "target_price": 12174.444,
     "analyst_count": 9,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:30.270272+00:00"
   },
   {
     "ticker": "HUDCO.NS",
@@ -8033,7 +8196,8 @@
     "target_price": 214.0,
     "analyst_count": 1,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:30.619527+00:00"
   },
   {
     "ticker": "PNBHOUSING.NS",
@@ -8082,7 +8246,8 @@
     "target_price": 1331.5385,
     "analyst_count": 13,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:30.801689+00:00"
   },
   {
     "ticker": "THERMAX.NS",
@@ -8131,7 +8296,8 @@
     "target_price": 3547.95,
     "analyst_count": 20,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:30.947898+00:00"
   },
   {
     "ticker": "ESCORTS.NS",
@@ -8180,7 +8346,8 @@
     "target_price": 2766.2104,
     "analyst_count": 19,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:31.194234+00:00"
   },
   {
     "ticker": "COCHINSHIP.NS",
@@ -8229,7 +8396,8 @@
     "target_price": 1400.4,
     "analyst_count": 5,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:31.384814+00:00"
   },
   {
     "ticker": "TATATECH.NS",
@@ -8278,7 +8446,8 @@
     "target_price": 757.7857,
     "analyst_count": 14,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:31.718969+00:00"
   },
   {
     "ticker": "FORCEMOT.NS",
@@ -8327,7 +8496,8 @@
     "target_price": 25737.0,
     "analyst_count": 1,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:31.827867+00:00"
   },
   {
     "ticker": "SCHNEIDER.NS",
@@ -8376,7 +8546,8 @@
     "target_price": 1348.3334,
     "analyst_count": 3,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:32.084699+00:00"
   },
   {
     "ticker": "BANDHANBNK.NS",
@@ -8425,7 +8596,8 @@
     "target_price": 186.7917,
     "analyst_count": 24,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:32.368574+00:00"
   },
   {
     "ticker": "WELSPUNLIV.NS",
@@ -8474,7 +8646,8 @@
     "target_price": 278.4,
     "analyst_count": 10,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:32.537340+00:00"
   },
   {
     "ticker": "SUNTV.NS",
@@ -8523,7 +8696,8 @@
     "target_price": 677.5455,
     "analyst_count": 11,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:32.679715+00:00"
   },
   {
     "ticker": "GRSE.NS",
@@ -8572,7 +8746,8 @@
     "target_price": 2736.75,
     "analyst_count": 8,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:32.841799+00:00"
   },
   {
     "ticker": "PIIND.NS",
@@ -8621,7 +8796,8 @@
     "target_price": 2214.64,
     "analyst_count": 25,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:33.004528+00:00"
   },
   {
     "ticker": "REDINGTON.NS",
@@ -8670,7 +8846,8 @@
     "target_price": 473.1429,
     "analyst_count": 7,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:33.232072+00:00"
   },
   {
     "ticker": "MANAPPURAM.NS",
@@ -8719,7 +8896,8 @@
     "target_price": 356.0,
     "analyst_count": 16,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:33.379231+00:00"
   },
   {
     "ticker": "DATAPATTNS.NS",
@@ -8768,7 +8946,8 @@
     "target_price": 4666.0835,
     "analyst_count": 12,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:33.540787+00:00"
   },
   {
     "ticker": "HATSUN.NS",
@@ -8817,7 +8996,8 @@
     "target_price": 996.0,
     "analyst_count": 2,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:33.734140+00:00"
   },
   {
     "ticker": "TATAELXSI.NS",
@@ -8866,7 +9046,8 @@
     "target_price": 3564.9333,
     "analyst_count": 15,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:33.934691+00:00"
   },
   {
     "ticker": "GILLETTE.NS",
@@ -8915,7 +9096,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:34.443100+00:00"
   },
   {
     "ticker": "TIMKEN.NS",
@@ -8964,7 +9146,8 @@
     "target_price": 3721.25,
     "analyst_count": 8,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:34.600688+00:00"
   },
   {
     "ticker": "ACC.NS",
@@ -9013,7 +9196,8 @@
     "target_price": 1364.4166,
     "analyst_count": 24,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:34.730390+00:00"
   },
   {
     "ticker": "KPIL.NS",
@@ -9062,7 +9246,8 @@
     "target_price": 1707.65,
     "analyst_count": 20,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:34.891159+00:00"
   },
   {
     "ticker": "GRANULES.NS",
@@ -9111,7 +9296,8 @@
     "target_price": 911.7778,
     "analyst_count": 9,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:35.019718+00:00"
   },
   {
     "ticker": "SUNDRMFAST.NS",
@@ -9160,7 +9346,8 @@
     "target_price": 1335.5,
     "analyst_count": 2,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:35.129196+00:00"
   },
   {
     "ticker": "DEEPAKNTR.NS",
@@ -9209,7 +9396,8 @@
     "target_price": 1818.2222,
     "analyst_count": 18,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:35.265936+00:00"
   },
   {
     "ticker": "IRB.NS",
@@ -9258,7 +9446,8 @@
     "target_price": 25.9,
     "analyst_count": 5,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:35.442763+00:00"
   },
   {
     "ticker": "CARBORUNIV.NS",
@@ -9307,7 +9496,8 @@
     "target_price": 1085.8572,
     "analyst_count": 7,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:35.699228+00:00"
   },
   {
     "ticker": "BRIGADE.NS",
@@ -9356,7 +9546,8 @@
     "target_price": 779.3571,
     "analyst_count": 14,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:35.858541+00:00"
   },
   {
     "ticker": "BEML.NS",
@@ -9405,7 +9596,8 @@
     "target_price": 2376.4,
     "analyst_count": 5,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:35.958808+00:00"
   },
   {
     "ticker": "RAMCOCEM.NS",
@@ -9454,7 +9646,8 @@
     "target_price": 932.6451,
     "analyst_count": 31,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:36.057636+00:00"
   },
   {
     "ticker": "KAJARIACER.NS",
@@ -9503,7 +9696,8 @@
     "target_price": 1412.8077,
     "analyst_count": 26,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:36.303677+00:00"
   },
   {
     "ticker": "CASTROLIND.NS",
@@ -9552,7 +9746,8 @@
     "target_price": 212.2,
     "analyst_count": 5,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:36.463417+00:00"
   },
   {
     "ticker": "SYNGENE.NS",
@@ -9601,7 +9796,8 @@
     "target_price": 510.0,
     "analyst_count": 8,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:36.580062+00:00"
   },
   {
     "ticker": "KAYNES.NS",
@@ -9650,7 +9846,8 @@
     "target_price": 3160.5715,
     "analyst_count": 21,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:36.737743+00:00"
   },
   {
     "ticker": "EMAMILTD.NS",
@@ -9699,7 +9896,8 @@
     "target_price": 504.0909,
     "analyst_count": 22,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:36.942491+00:00"
   },
   {
     "ticker": "TATACHEM.NS",
@@ -9748,7 +9946,8 @@
     "target_price": 671.5555,
     "analyst_count": 9,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:37.090997+00:00"
   },
   {
     "ticker": "FINEORG.NS",
@@ -9797,7 +9996,8 @@
     "target_price": 5516.727,
     "analyst_count": 11,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:37.398286+00:00"
   },
   {
     "ticker": "ELGIEQUIP.NS",
@@ -9846,7 +10046,8 @@
     "target_price": 691.6,
     "analyst_count": 5,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:38.550384+00:00"
   },
   {
     "ticker": "SHILPAMED.NS",
@@ -9895,7 +10096,8 @@
     "target_price": 1026.5,
     "analyst_count": 4,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:38.876520+00:00"
   },
   {
     "ticker": "PFIZER.NS",
@@ -9944,7 +10146,8 @@
     "target_price": 5068.6,
     "analyst_count": 5,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:39.031999+00:00"
   },
   {
     "ticker": "SUMICHEM.NS",
@@ -9993,7 +10196,8 @@
     "target_price": 494.25,
     "analyst_count": 8,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:39.192532+00:00"
   },
   {
     "ticker": "CESC.NS",
@@ -10042,7 +10246,8 @@
     "target_price": 189.4167,
     "analyst_count": 12,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:39.508743+00:00"
   },
   {
     "ticker": "KFINTECH.NS",
@@ -10091,7 +10296,8 @@
     "target_price": 1090.8823,
     "analyst_count": 17,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:39.656234+00:00"
   },
   {
     "ticker": "POLYMED.NS",
@@ -10140,7 +10346,8 @@
     "target_price": 1903.3334,
     "analyst_count": 6,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:39.813328+00:00"
   },
   {
     "ticker": "DEVYANI.NS",
@@ -10189,7 +10396,8 @@
     "target_price": 150.9565,
     "analyst_count": 23,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:39.993369+00:00"
   },
   {
     "ticker": "PVRINOX.NS",
@@ -10238,7 +10446,8 @@
     "target_price": 1718.3889,
     "analyst_count": 18,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:40.120496+00:00"
   },
   {
     "ticker": "CREDITACC.NS",
@@ -10287,7 +10496,8 @@
     "target_price": 1578.0,
     "analyst_count": 16,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:40.337051+00:00"
   },
   {
     "ticker": "NATCOPHARM.NS",
@@ -10336,7 +10546,8 @@
     "target_price": 1001.9,
     "analyst_count": 10,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:40.488877+00:00"
   },
   {
     "ticker": "KANSAINER.NS",
@@ -10385,7 +10596,8 @@
     "target_price": 243.8824,
     "analyst_count": 17,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:40.611041+00:00"
   },
   {
     "ticker": "ATUL.NS",
@@ -10434,7 +10646,8 @@
     "target_price": 7286.1665,
     "analyst_count": 12,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:40.737739+00:00"
   },
   {
     "ticker": "BALRAMCHIN.NS",
@@ -10483,7 +10696,8 @@
     "target_price": 843.0,
     "analyst_count": 4,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:40.903707+00:00"
   },
   {
     "ticker": "SOBHA.NS",
@@ -10532,7 +10746,8 @@
     "target_price": 1726.1111,
     "analyst_count": 18,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:41.105550+00:00"
   },
   {
     "ticker": "CEATLTD.NS",
@@ -10581,7 +10796,8 @@
     "target_price": 3887.5,
     "analyst_count": 18,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:41.247562+00:00"
   },
   {
     "ticker": "KPITTECH.NS",
@@ -10630,7 +10846,8 @@
     "target_price": 607.2857,
     "analyst_count": 21,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:41.412857+00:00"
   },
   {
     "ticker": "ZYDUSWELL.NS",
@@ -10679,7 +10896,8 @@
     "target_price": 582.625,
     "analyst_count": 8,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:41.602169+00:00"
   },
   {
     "ticker": "PARADEEP.NS",
@@ -10728,7 +10946,8 @@
     "target_price": 153.25,
     "analyst_count": 4,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:41.747572+00:00"
   },
   {
     "ticker": "ECLERX.NS",
@@ -10777,7 +10996,8 @@
     "target_price": 1832.5454,
     "analyst_count": 11,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:41.901508+00:00"
   },
   {
     "ticker": "CROMPTON.NS",
@@ -10826,7 +11046,8 @@
     "target_price": 318.75,
     "analyst_count": 32,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:42.084866+00:00"
   },
   {
     "ticker": "GPIL.NS",
@@ -10875,7 +11096,8 @@
     "target_price": 290.0,
     "analyst_count": 1,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:42.241283+00:00"
   },
   {
     "ticker": "VGUARD.NS",
@@ -10924,7 +11146,8 @@
     "target_price": 381.625,
     "analyst_count": 16,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:42.331923+00:00"
   },
   {
     "ticker": "BIKAJI.NS",
@@ -10973,7 +11196,8 @@
     "target_price": 624.0909,
     "analyst_count": 11,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:42.545731+00:00"
   },
   {
     "ticker": "NUVOCO.NS",
@@ -11022,7 +11246,8 @@
     "target_price": 440.3158,
     "analyst_count": 19,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:42.643821+00:00"
   },
   {
     "ticker": "CYIENT.NS",
@@ -11071,7 +11296,8 @@
     "target_price": 1240.0952,
     "analyst_count": 21,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:42.833269+00:00"
   },
   {
     "ticker": "RAINBOW.NS",
@@ -11120,7 +11346,8 @@
     "target_price": 1631.8572,
     "analyst_count": 14,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:42.927092+00:00"
   },
   {
     "ticker": "METROPOLIS.NS",
@@ -11169,7 +11396,8 @@
     "target_price": 683.0,
     "analyst_count": 19,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:43.088004+00:00"
   },
   {
     "ticker": "ZENSARTECH.NS",
@@ -11218,7 +11446,8 @@
     "target_price": 600.5,
     "analyst_count": 12,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:43.212942+00:00"
   },
   {
     "ticker": "TRIDENT.NS",
@@ -11267,7 +11496,8 @@
     "target_price": 27.5,
     "analyst_count": 2,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:43.308340+00:00"
   },
   {
     "ticker": "VINATIORGA.NS",
@@ -11316,7 +11546,8 @@
     "target_price": 1441.8462,
     "analyst_count": 13,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:43.494479+00:00"
   },
   {
     "ticker": "EIDPARRY.NS",
@@ -11365,7 +11596,8 @@
     "target_price": 1006.0,
     "analyst_count": 1,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:43.624619+00:00"
   },
   {
     "ticker": "SAREGAMA.NS",
@@ -11414,7 +11646,8 @@
     "target_price": 748.25,
     "analyst_count": 4,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:43.852968+00:00"
   },
   {
     "ticker": "BLUEDART.NS",
@@ -11463,7 +11696,8 @@
     "target_price": 5779.6,
     "analyst_count": 5,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:44.010349+00:00"
   },
   {
     "ticker": "UTIAMC.NS",
@@ -11512,7 +11746,8 @@
     "target_price": 980.2353,
     "analyst_count": 17,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:44.145423+00:00"
   },
   {
     "ticker": "JMFINANCIL.NS",
@@ -11561,7 +11796,8 @@
     "target_price": 160.0,
     "analyst_count": 1,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:44.419006+00:00"
   },
   {
     "ticker": "IRCON.NS",
@@ -11610,7 +11846,8 @@
     "target_price": 114.0,
     "analyst_count": 1,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:44.611372+00:00"
   },
   {
     "ticker": "TITAGARH.NS",
@@ -11659,7 +11896,8 @@
     "target_price": 995.4445,
     "analyst_count": 9,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:44.845855+00:00"
   },
   {
     "ticker": "ELECON.NS",
@@ -11708,7 +11946,8 @@
     "target_price": 600.0,
     "analyst_count": 1,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:44.987344+00:00"
   },
   {
     "ticker": "HOMEFIRST.NS",
@@ -11757,7 +11996,8 @@
     "target_price": 1383.3478,
     "analyst_count": 23,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:45.181566+00:00"
   },
   {
     "ticker": "LEMONTREE.NS",
@@ -11806,7 +12046,8 @@
     "target_price": 154.6818,
     "analyst_count": 22,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:45.445609+00:00"
   },
   {
     "ticker": "TIPSMUSIC.NS",
@@ -11855,7 +12096,8 @@
     "target_price": 845.0,
     "analyst_count": 3,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:45.838909+00:00"
   },
   {
     "ticker": "IEX.NS",
@@ -11904,7 +12146,8 @@
     "target_price": 130.25,
     "analyst_count": 12,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:46.027835+00:00"
   },
   {
     "ticker": "AVANTIFEED.NS",
@@ -11953,7 +12196,8 @@
     "target_price": 793.0,
     "analyst_count": 2,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:46.188292+00:00"
   },
   {
     "ticker": "APTUS.NS",
@@ -12002,7 +12246,8 @@
     "target_price": 295.8889,
     "analyst_count": 18,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:46.466534+00:00"
   },
   {
     "ticker": "RITES.NS",
@@ -12051,7 +12296,8 @@
     "target_price": 259.5,
     "analyst_count": 2,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:46.703100+00:00"
   },
   {
     "ticker": "RAYMOND.NS",
@@ -12100,7 +12346,8 @@
     "target_price": 1240.0,
     "analyst_count": 2,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:46.851401+00:00"
   },
   {
     "ticker": "AAVAS.NS",
@@ -12149,7 +12396,8 @@
     "target_price": 1568.7142,
     "analyst_count": 21,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:46.963100+00:00"
   },
   {
     "ticker": "TANLA.NS",
@@ -12198,7 +12446,8 @@
     "target_price": 619.0,
     "analyst_count": 2,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:47.165859+00:00"
   },
   {
     "ticker": "SUDARSCHEM.NS",
@@ -12247,7 +12496,8 @@
     "target_price": 1365.7142,
     "analyst_count": 7,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:47.334168+00:00"
   },
   {
     "ticker": "THYROCARE.NS",
@@ -12296,7 +12546,8 @@
     "target_price": 671.6667,
     "analyst_count": 6,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:47.612253+00:00"
   },
   {
     "ticker": "NCC.NS",
@@ -12345,7 +12596,8 @@
     "target_price": 173.7,
     "analyst_count": 10,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:47.778869+00:00"
   },
   {
     "ticker": "OLECTRA.NS",
@@ -12394,7 +12646,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:47.926579+00:00"
   },
   {
     "ticker": "BATAINDIA.NS",
@@ -12443,7 +12696,8 @@
     "target_price": 658.3571,
     "analyst_count": 14,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:48.337990+00:00"
   },
   {
     "ticker": "KEC.NS",
@@ -12492,7 +12746,8 @@
     "target_price": 410.875,
     "analyst_count": 24,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:48.488598+00:00"
   },
   {
     "ticker": "RATEGAIN.NS",
@@ -12541,7 +12796,8 @@
     "target_price": 1042.8334,
     "analyst_count": 12,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:48.592426+00:00"
   },
   {
     "ticker": "GALAXYSURF.NS",
@@ -12590,7 +12846,8 @@
     "target_price": 2703.0,
     "analyst_count": 11,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:48.790935+00:00"
   },
   {
     "ticker": "EPL.NS",
@@ -12639,7 +12896,8 @@
     "target_price": 314.1667,
     "analyst_count": 6,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:49.073851+00:00"
   },
   {
     "ticker": "JYOTHYLAB.NS",
@@ -12688,7 +12946,8 @@
     "target_price": 214.1818,
     "analyst_count": 11,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:49.223198+00:00"
   },
   {
     "ticker": "IXIGO.NS",
@@ -12737,7 +12996,8 @@
     "target_price": 185.4,
     "analyst_count": 10,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:49.455464+00:00"
   },
   {
     "ticker": "MEDPLUS.NS",
@@ -12786,7 +13046,8 @@
     "target_price": 885.4286,
     "analyst_count": 7,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:49.650405+00:00"
   },
   {
     "ticker": "CLEAN.NS",
@@ -12835,7 +13096,8 @@
     "target_price": 913.8571,
     "analyst_count": 14,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:49.798585+00:00"
   },
   {
     "ticker": "TTKPRESTIG.NS",
@@ -12884,7 +13146,8 @@
     "target_price": 710.5714,
     "analyst_count": 7,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:50.051557+00:00"
   },
   {
     "ticker": "GMMPFAUDLR.NS",
@@ -12933,7 +13196,8 @@
     "target_price": 1800.0,
     "analyst_count": 1,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:50.197862+00:00"
   },
   {
     "ticker": "CAMPUS.NS",
@@ -12982,7 +13246,8 @@
     "target_price": 282.75,
     "analyst_count": 8,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:50.335539+00:00"
   },
   {
     "ticker": "SKIPPER.NS",
@@ -13031,7 +13296,8 @@
     "target_price": 585.0,
     "analyst_count": 2,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:50.667505+00:00"
   },
   {
     "ticker": "JUSTDIAL.NS",
@@ -13080,7 +13346,8 @@
     "target_price": 962.6667,
     "analyst_count": 6,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:50.765447+00:00"
   },
   {
     "ticker": "SPARC.NS",
@@ -13129,7 +13396,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:51.270778+00:00"
   },
   {
     "ticker": "EQUITASBNK.NS",
@@ -13178,7 +13446,8 @@
     "target_price": 75.0,
     "analyst_count": 18,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:51.434467+00:00"
   },
   {
     "ticker": "NEWGEN.NS",
@@ -13227,7 +13496,8 @@
     "target_price": 550.1667,
     "analyst_count": 6,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:51.911113+00:00"
   },
   {
     "ticker": "GSFC.NS",
@@ -13276,7 +13546,8 @@
     "target_price": 160.0,
     "analyst_count": 1,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:52.141000+00:00"
   },
   {
     "ticker": "TRIVENI.NS",
@@ -13325,7 +13596,8 @@
     "target_price": 343.3333,
     "analyst_count": 3,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:52.305354+00:00"
   },
   {
     "ticker": "QUESS.NS",
@@ -13374,7 +13646,8 @@
     "target_price": 356.75,
     "analyst_count": 8,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:52.518532+00:00"
   },
   {
     "ticker": "MASTEK.NS",
@@ -13423,7 +13696,8 @@
     "target_price": 1837.6,
     "analyst_count": 5,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:52.750048+00:00"
   },
   {
     "ticker": "HAWKINCOOK.NS",
@@ -13472,7 +13746,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:52.845938+00:00"
   },
   {
     "ticker": "MAPMYINDIA.NS",
@@ -13521,7 +13796,8 @@
     "target_price": 1118.8334,
     "analyst_count": 6,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:52.989173+00:00"
   },
   {
     "ticker": "HAPPSTMNDS.NS",
@@ -13570,7 +13846,8 @@
     "target_price": 411.0,
     "analyst_count": 6,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:53.126707+00:00"
   },
   {
     "ticker": "SHOPERSTOP.NS",
@@ -13619,7 +13896,8 @@
     "target_price": 397.875,
     "analyst_count": 8,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:53.345274+00:00"
   },
   {
     "ticker": "ICRA.NS",
@@ -13668,7 +13946,8 @@
     "target_price": 6139.5,
     "analyst_count": 2,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:53.622032+00:00"
   },
   {
     "ticker": "SUBROS.NS",
@@ -13717,7 +13996,8 @@
     "target_price": 895.5,
     "analyst_count": 2,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:53.896471+00:00"
   },
   {
     "ticker": "UFLEX.NS",
@@ -13766,7 +14046,8 @@
     "target_price": 714.0,
     "analyst_count": 1,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:54.009094+00:00"
   },
   {
     "ticker": "LATENTVIEW.NS",
@@ -13815,7 +14096,8 @@
     "target_price": 250.6,
     "analyst_count": 5,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:54.109792+00:00"
   },
   {
     "ticker": "DHANUKA.NS",
@@ -13864,7 +14146,8 @@
     "target_price": 1241.5555,
     "analyst_count": 9,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:54.546856+00:00"
   },
   {
     "ticker": "KOLTEPATIL.NS",
@@ -13913,7 +14196,8 @@
     "target_price": 528.0,
     "analyst_count": 3,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:54.642883+00:00"
   },
   {
     "ticker": "GHCL.NS",
@@ -13962,7 +14246,8 @@
     "target_price": 800.0,
     "analyst_count": 1,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:54.792815+00:00"
   },
   {
     "ticker": "SYMPHONY.NS",
@@ -14011,7 +14296,8 @@
     "target_price": 765.0,
     "analyst_count": 7,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:55.076454+00:00"
   },
   {
     "ticker": "RALLIS.NS",
@@ -14060,7 +14346,8 @@
     "target_price": 240.7333,
     "analyst_count": 15,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:55.247073+00:00"
   },
   {
     "ticker": "VIPIND.NS",
@@ -14109,7 +14396,8 @@
     "target_price": 260.7143,
     "analyst_count": 7,
     "recommendation": "underperform",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:55.347255+00:00"
   },
   {
     "ticker": "LUXIND.NS",
@@ -14158,7 +14446,8 @@
     "target_price": 1391.0,
     "analyst_count": 1,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:55.710726+00:00"
   },
   {
     "ticker": "GREENPLY.NS",
@@ -14207,7 +14496,8 @@
     "target_price": 366.2143,
     "analyst_count": 14,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:55.866939+00:00"
   },
   {
     "ticker": "UNIPARTS.NS",
@@ -14256,7 +14546,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:55.967398+00:00"
   },
   {
     "ticker": "PSPPROJECT.NS",
@@ -14305,7 +14596,8 @@
     "target_price": 907.1429,
     "analyst_count": 7,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:56.261343+00:00"
   },
   {
     "ticker": "SOLARA.NS",
@@ -14354,7 +14646,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:56.395312+00:00"
   },
   {
     "ticker": "KNRCON.NS",
@@ -14403,7 +14696,8 @@
     "target_price": 134.0714,
     "analyst_count": 14,
     "recommendation": "hold",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:56.554481+00:00"
   },
   {
     "ticker": "HIKAL.NS",
@@ -14452,7 +14746,8 @@
     "target_price": 300.0,
     "analyst_count": 1,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:56.685126+00:00"
   },
   {
     "ticker": "ROUTE.NS",
@@ -14501,7 +14796,8 @@
     "target_price": 656.6667,
     "analyst_count": 3,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:56.840064+00:00"
   },
   {
     "ticker": "TASTYBITE.NS",
@@ -14550,7 +14846,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:56.964826+00:00"
   },
   {
     "ticker": "NOCIL.NS",
@@ -14599,7 +14896,8 @@
     "target_price": 185.5,
     "analyst_count": 6,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:57.186304+00:00"
   },
   {
     "ticker": "ROSSARI.NS",
@@ -14648,7 +14946,8 @@
     "target_price": 575.5,
     "analyst_count": 4,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:57.380298+00:00"
   },
   {
     "ticker": "UTKARSHBNK.NS",
@@ -14697,7 +14996,8 @@
     "target_price": 18.0,
     "analyst_count": 2,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:57.483424+00:00"
   },
   {
     "ticker": "VENKEYS.NS",
@@ -14746,7 +15046,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:58.685670+00:00"
   },
   {
     "ticker": "TEAMLEASE.NS",
@@ -14795,7 +15096,8 @@
     "target_price": 1457.1818,
     "analyst_count": 11,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:58.879352+00:00"
   },
   {
     "ticker": "SPANDANA.NS",
@@ -14844,7 +15146,8 @@
     "target_price": 257.5,
     "analyst_count": 4,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:59.009156+00:00"
   },
   {
     "ticker": "TVTODAY.NS",
@@ -14893,7 +15196,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:59.203387+00:00"
   },
   {
     "ticker": "RELIANCE.NS",
@@ -14942,7 +15246,8 @@
     "target_price": 1610.0,
     "analyst_count": 25,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:59.465629+00:00"
   },
   {
     "ticker": "TCS.NS",
@@ -14991,7 +15296,8 @@
     "target_price": 2415.3901,
     "analyst_count": 41,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:42:59.860854+00:00"
   },
   {
     "ticker": "IOC.NS",
@@ -15040,7 +15346,8 @@
     "target_price": 157.4194,
     "analyst_count": 31,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:43:00.106550+00:00"
   },
   {
     "ticker": "BOSCHLTD.NS",
@@ -15089,7 +15396,8 @@
     "target_price": 53133.6,
     "analyst_count": 5,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:43:00.229869+00:00"
   },
   {
     "ticker": "ASHOKLEY.NS",
@@ -15138,7 +15446,8 @@
     "target_price": 183.3529,
     "analyst_count": 34,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:43:00.469411+00:00"
   },
   {
     "ticker": "MCX.NS",
@@ -15187,7 +15496,8 @@
     "target_price": 3922.5,
     "analyst_count": 16,
     "recommendation": "strong_buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:43:00.622953+00:00"
   },
   {
     "ticker": "RECLTD.NS",
@@ -15236,7 +15546,8 @@
     "target_price": 387.7692,
     "analyst_count": 13,
     "recommendation": "none",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:43:00.769172+00:00"
   },
   {
     "ticker": "AIAENG.NS",
@@ -15285,7 +15596,8 @@
     "target_price": 4271.3076,
     "analyst_count": 13,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:43:00.901041+00:00"
   },
   {
     "ticker": "JUBLFOOD.NS",
@@ -15334,7 +15646,8 @@
     "target_price": 544.4138,
     "analyst_count": 29,
     "recommendation": "buy",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:43:01.143906+00:00"
   },
   {
     "ticker": "GUJGASLTD.NS",
@@ -15383,7 +15696,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:43:01.291563+00:00"
   },
   {
     "ticker": "INFOSYS.NS",
@@ -15432,7 +15746,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:43:01.393312+00:00"
   },
   {
     "ticker": "TATAMOTORS.NS",
@@ -15481,7 +15796,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:43:01.631868+00:00"
   },
   {
     "ticker": "ZOMATO.NS",
@@ -15530,7 +15846,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:43:01.853801+00:00"
   },
   {
     "ticker": "TVSMOTORS.NS",
@@ -15579,7 +15896,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:43:01.959612+00:00"
   },
   {
     "ticker": "EXLSERVICE.NS",
@@ -15628,7 +15946,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:43:02.114518+00:00"
   },
   {
     "ticker": "HIMADRI.NS",
@@ -15677,7 +15996,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:43:02.238690+00:00"
   },
   {
     "ticker": "ISEC.NS",
@@ -15726,7 +16046,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:43:02.364065+00:00"
   },
   {
     "ticker": "MTAR.NS",
@@ -15775,7 +16096,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:43:02.458503+00:00"
   },
   {
     "ticker": "PRAJ.NS",
@@ -15824,7 +16146,8 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:43:02.562231+00:00"
   },
   {
     "ticker": "SEQUENT.NS",
@@ -15873,6 +16196,7 @@
     "target_price": null,
     "analyst_count": null,
     "recommendation": "",
-    "news": []
+    "news": [],
+    "news_updated_at": "2026-12-01T17:43:02.731796+00:00"
   }
 ]
