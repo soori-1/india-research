@@ -1,10 +1,8 @@
 {
-  "last_financial_update": "2026-11-01T07:46:40.780272+00:00",
+  "last_financial_update": "2026-12-01T17:39:26.207371+00:00",
   "total_companies": 324,
   "fetch_ok": 325,
   "fetch_failed": 0,
   "fetch_skipped": 0,
-  "source": "Yahoo Finance via yfinance",
-  "last_news_update": "2026-11-28T09:04:56.405092+00:00",
-  "news_updated_count": 324
+  "source": "Yahoo Finance via yfinance"
 }
